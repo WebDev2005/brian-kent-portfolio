@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10191c">
+  <meta name="description" content="The personal portfolio of Brian Kent A. Balladares, an Information Systems student and aspiring IT professional.">
+  <title>Contact | Brian Kent A. Balladares</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="Brian Kent Balladares home"><span class="brand-mark">BK</span><span>Brian Kent<span class="brand-muted">.</span></span></a>
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+  <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a class="nav-link " href="index.html" >Home</a><a class="nav-link " href="about.html" >About</a><a class="nav-link " href="projects.html" >Projects</a><a class="nav-link active" href="contact.html" aria-current="page">Contact</a></nav>
+</header>
+<main id="main" class="page-main">
+  <section class="page-hero section-wrap"><p class="eyebrow">LET'S START A CONVERSATION</p><h1>Have something<br>in <span class="accent">mind?</span></h1><p class="hero-lead narrow">Whether it's an opportunity, a collaboration, or a question about my projects, I'd be glad to hear from you.</p></section>
+  <section class="section-wrap contact-layout">
+    <div class="contact-copy">
+      <p class="eyebrow">GET IN TOUCH</p>
+      <h2>Let's talk about<br>what's next.</h2>
+      <p class="muted">Use the form to prepare an email message, or visit my GitHub profile to see what I'm working on.</p>
+      <div class="contact-detail">
+        <span class="contact-symbol" aria-hidden="true">GH</span>
+        <div>
+          <small>EMAIL</small>
+          <a href="briankentballdares23@gmail.com"
+             target="_blank"
+             rel="noopener noreferrer">
+            Send me an email ↗
+          </a>
+        </div>
+        <div>
+          <small>GITHUB</small>
+          <a href="https://github.com/WebDev2005"
+             target="_blank"
+             rel="noopener noreferrer">
+            Visit my GitHub profile ↗
+          </a>
+        </div>
+      </div>
+    </div>
+    <form class="contact-form" id="contact-form">
+      <label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Enter your name" required>
+      <label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required>
+      <label for="subject">Subject</label><input id="subject" name="subject" type="text" placeholder="What would you like to discuss?" required>
+      <label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+      <button class="button button-primary form-submit" type="submit">Prepare email <span aria-hidden="true">↗</span></button>
+      <p class="form-note" id="form-status" role="status">This form opens your default email application; it does not send or store messages on this website.</p>
+    </form>
+  </section>
+</main>
+<footer class="site-footer"><span>© <span data-year></span> Brian Kent A. Balladares</span><span>Designed with intention.</span><a href="#main">Back to top ↑</a></footer>
+</body></html>
